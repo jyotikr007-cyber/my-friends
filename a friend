@@ -1,3 +1,30 @@
-hello! i'm jyoti here i'll tell you about a friend .
-it is said: a true friend is indeed when needed
-true friend is rare
+import turtle
+j = turtle.Turtle()
+def color():
+    j.isvisible()
+    j.speed(0)
+    j.pensize(2)
+    lst = ["red","green","yellow","orange","black","blue"]
+    for i in range(27):
+        j.left(15)
+        j.circle(52)
+        j.color(lst[i%6])
+    j.left(225)
+    j.up()
+    j.forward(90)
+    j.down()
+    j.color("black")
+    j.forward(150)
+    j.backward(90)
+    j.right(109)
+    j.forward(105)
+    lst = ["red","green","yellow","pink","blue","brown"]
+    for i in range(27):
+        j.left(15)
+        j.circle(20)
+        j.color(lst[i%6])
+   
+    
+    
+    
+color()       
